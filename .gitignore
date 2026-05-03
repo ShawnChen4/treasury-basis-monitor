@@ -1,0 +1,15 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (regenerable from scripts)
+*.csv
+*.parquet
+
+# OS files
+.DS_Store
+Thumbs.db
